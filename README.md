@@ -16,8 +16,8 @@ I build security projects and document them: what I set up, what broke, and how 
 
 ### Experience
 
-- **TechX, Data Science Intern (cybersecurity and data), Feb to Apr 2026:** fixed an injection/XSS flaw and added input validation, rate limiting, error handling and 11 API tests for a FastAPI service. [See the merged pull request](https://github.com/TechX-Resources/startup-validator/pull/72). Also tightened IAM access on an AWS EC2/Nginx deployment.
-- **TruBridge, Healthcare Data Analytics Extern, Oct to Dec 2025:** cleaned healthcare datasets in Python, compared infection rates across 4 population factors, and built Power BI dashboards.
+- **TechX, Cybersecurity & Data Analytics Intern (remote), Feb to Apr 2026:** fixed an injection/XSS flaw and added input validation, rate limiting, error handling and 11 API tests for a FastAPI service. [See the merged pull request](https://github.com/TechX-Resources/startup-validator/pull/72). Also tightened IAM access on an AWS EC2/Nginx deployment.
+- **TruBridge, Healthcare Data Analytics Extern (remote), Oct to Dec 2025:** cleaned healthcare datasets in Python, compared infection rates across 4 population factors, and built Power BI dashboards.
 
 ### Education and certifications
 
